@@ -1,16 +1,18 @@
-## Hi there 👋
+# Good morning, I'm ErikaCarsonZE32 🔧
 
-<!--
-**ErikaCarsonZE32/ErikaCarsonZE32** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Database engineer · Optimizing for simplicity
 
-Here are some ideas to get you started:
+> Hello world! Software developer · film photography & digital art · Java & Kotlin 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- `Python & Django`
+- `Rust`
+- `Python`
+- `Lua`
+- `Java`
+- self-hosting
+- distributed systems
+- distributed systems
+- 🌱 Learning Mandarin and Italian
+- 🔭 Currently building a self-hosted dashboard
+- Big on violin
+- Collecting hobbies faster than time
